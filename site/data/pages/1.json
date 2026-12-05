@@ -1,8 +1,20 @@
 {
   "posts": [
     {
+      "date": "24.11.2026",
+      "title": "Choosing Godot version to use",
+      "description": "Selecting a Godot version requires balancing modern features with specific platform requirements. C# and GDScript provide different advantages regarding developer workflow and cross-platform deployment. Each choice involves distinct trade-offs concerning project scope, security, and technical stability.",
+      "id": "choosing-godot-version-to-use",
+      "tags": [
+        "GameDev",
+        "Godot",
+        "C#",
+        "GDScript"
+      ]
+    },
+    {
       "date": "17.11.2026",
-      "description": "Indie game development has become more accessible than ever before due to advancements in technology and the rise of affordable game engines.",
+      "description": "Embarking on a game development journey requires both a creative spark and a solid technical foundation in software architecture. In this post, I share my criteria for choosing the right tools and why I believe hands-on learning is the best way to master the craft. ",
       "id": "starting-game-dev-journey",
       "title": "Starting My Game Dev Journey",
       "tags": [

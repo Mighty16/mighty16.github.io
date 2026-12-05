@@ -8,6 +8,9 @@ tags:
   - Unreal Engine
 title: Starting My Game Dev Journey
 date: 17.11.2026
+next:
+  id: choosing-godot-version-to-use
+  title: Choosing Godot version to use
 ---
 
 In game development, you have to be creative. You have to come up with ideas for game mechanics, graphics, and storylines. You also have to be able to think critically about your own work, and make decisions about what works and what doesn’t. These skills are transferable to any creative field, from writing to art to music.  
