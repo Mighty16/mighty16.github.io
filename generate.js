@@ -52,18 +52,18 @@ function escapeXml(value) {
 function buildSitemap(pages) {
   const entries = [
     { path: '/' },
-    { path: '/posts' },
-    { path: '/about' }
+    { path: '/posts/' },
+    { path: '/about/' }
   ]
   pages.forEach(pageData => {
     const page = pageData.current || 1
     if (page > 1) {
-      entries.push({ path: '/posts/pages/' + page })
+      entries.push({ path: '/posts/pages/' + page + '/' })
     }
     const posts = pageData.posts || []
     posts.forEach(post => {
       entries.push({
-        path: '/posts/' + post.id,
+        path: '/posts/' + post.id + '/',
         lastmod: toW3CDate(post.date)
       })
     })
