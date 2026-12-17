@@ -104,6 +104,11 @@ function writeRouteShells(pages) {
     const dir = path.join(repoDir, route)
     fs.mkdirSync(dir, { recursive: true })
     fs.copyFileSync(indexHtml, path.join(dir, 'index.html'))
+    const shellPath = path.join(dir, 'index.html')
+    let html = fs.readFileSync(shellPath, 'utf8')
+    const canonicalUrl = route === '/home' ? SITE_URL + '/' : SITE_URL + route + '/'
+    html = html.replace(/<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${canonicalUrl}">`)
+    fs.writeFileSync(shellPath, html)
   })
   console.log(`generate: wrote ${routes.length} route shells (HTTP 200 fallback)`)
 }
